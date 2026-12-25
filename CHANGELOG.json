@@ -1,6 +1,6 @@
 {
   "proyecto": "CueLingo",
-  "version_actual": "0.1.0",
+  "version_actual": "0.2.0",
   "cambios": [
     {
       "fecha": "2026-12-25",
@@ -8,6 +8,13 @@
       "codigo": "CHG-0001",
       "pr": 1,
       "descripcion": "Puesta en marcha del repositorio: CLAUDE.md y registro de cambios."
+    },
+    {
+      "fecha": "2026-12-25",
+      "version": "0.2.0",
+      "codigo": "CHG-0002",
+      "pr": 2,
+      "descripcion": "App base Android (.NET MAUI) con pantalla de bienvenida y generación automática del APK."
     }
   ]
 }
