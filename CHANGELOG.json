@@ -1,0 +1,13 @@
+{
+  "proyecto": "CueLingo",
+  "version_actual": "0.1.0",
+  "cambios": [
+    {
+      "fecha": "2026-12-25",
+      "version": "0.1.0",
+      "codigo": "CHG-0001",
+      "pr": 1,
+      "descripcion": "Puesta en marcha del repositorio: CLAUDE.md y registro de cambios."
+    }
+  ]
+}
